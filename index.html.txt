@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>WorthYourCart</title>
+</head>
+<body>
+  <h1>Welcome to WorthYourCart</h1>
+  <p>This website is live on the internet.</p>
+  <p>More coming soon.</p>
+</body>
+</html>
